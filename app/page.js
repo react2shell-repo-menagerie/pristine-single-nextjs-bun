@@ -22,7 +22,6 @@ export default function Home() {
 }, null, 2)}
         </pre>
       </div>
-
       <div style={{ marginTop: '2rem', padding: '1rem', background: '#fff3cd', borderRadius: '4px' }}>
         <h3>Bun-Specific Notes:</h3>
         <ul>
